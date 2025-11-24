@@ -139,6 +139,14 @@ This project demonstrates:
 
 ---
 
+## 📸 Screenshots
+
+| Home | Add Task | Edit Task |
+|------|----------|-----------|
+| ![](assets/screenshots/home.jpg) | ![](assets/screenshots/add_task.jpg) | ![](assets/screenshots/edit_delete_task.jpg) |
+
+---
+
 ## 👤 Developer
 
 **Fikri Saragih**  
