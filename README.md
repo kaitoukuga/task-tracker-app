@@ -141,7 +141,7 @@ This project demonstrates:
 
 ## 📸 Screenshots
 
-| Home | Add Task | Edit Task |
+| Home | Add Task | Edit & Delete Task |
 |------|----------|-----------|
 | ![](assets/screenshots/home.jpg) | ![](assets/screenshots/add_task.jpg) | ![](assets/screenshots/edit_delete_task.jpg) |
 
